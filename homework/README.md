@@ -1,10 +1,6 @@
 # Homework
 
-- Homework1 (Nov 12)
-- Homework2 (Nov 29)
-- COAL-Project (Nov 12) — see also `../project/`
+- HOMEWORK1 — [HOMEWORK1 COA-AL.docx](https://drive.google.com/file/d/1kiJ97IUPN13mvM5Tf-CxUb2WZBnd965w/view)
+- Homework 2 — text-only material in Google Classroom (edited Nov 29), no attachment
 
-Homework files will be added in this folder.
-
-
-
+Drive links may require sign-in / Classroom access.
