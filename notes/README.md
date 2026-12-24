@@ -39,4 +39,5 @@ Lecture PDFs and books stay in Google Classroom / Drive and are linked, not copi
 - [Week 11 — System V ABI Calling Convention](week-11-system-v-abi.md)
 - [Conditional Jumps and `cmp`](conditional-jumps-and-cmp.md)
 - [Addressing Modes](addressing-modes.md)
+- [Array Traversal: Minimum, Maximum and Reverse](array-traversal-min-max-reverse.md)
 - [Week 10–11 Practice Questions (with answer key)](week-10-11-practice-questions.md)
