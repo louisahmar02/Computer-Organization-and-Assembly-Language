@@ -40,4 +40,5 @@ Lecture PDFs and books stay in Google Classroom / Drive and are linked, not copi
 - [Conditional Jumps and `cmp`](conditional-jumps-and-cmp.md)
 - [Addressing Modes](addressing-modes.md)
 - [Array Traversal: Minimum, Maximum and Reverse](array-traversal-min-max-reverse.md)
+- [Loops and Counters](loops-and-counters.md)
 - [Week 10–11 Practice Questions (with answer key)](week-10-11-practice-questions.md)
